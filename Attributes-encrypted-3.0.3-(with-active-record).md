@@ -1,4 +1,4 @@
-#attributes encrypted 3.0.3 (with active record)
+attr_encrypted 3.0.3 (with active record)
 
 In your model add
 
